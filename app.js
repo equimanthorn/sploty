@@ -249,19 +249,23 @@
       if (!src) return;
       const caption = String(raw.caption || raw.title || '').trim();
       const alt = String(raw.alt || caption || 'Ilustracja').trim();
+      const aiGenerated = Boolean(raw.aiGenerated || opts.aiGenerated);
+      const aspect = raw.aspect === 'portrait' ? 'portrait' : '';
       const globalIdx = mediaCollector.length;
-      mediaCollector.push({ src, alt, caption });
-      valid.push({ src, alt, caption, globalIdx });
+      mediaCollector.push({ src, alt, caption, aiGenerated });
+      valid.push({ src, alt, caption, aiGenerated, aspect, globalIdx });
     });
 
     if (!valid.length) return '';
 
-    const countAttr = valid.length <= 4 ? String(valid.length) : 'many';
+    const countAttr = valid.length <= 4 ? String(valid.length) : valid.length % 2 === 1 ? 'odd' : 'even';
     const cardsHtml = valid
       .map((item, idx) => {
         const plateRoman = toRoman(opts.startNum ? opts.startNum + idx : idx + 1);
+        const aspectAttr = item.aspect ? ` data-aspect="${item.aspect}"` : '';
+        const aiTag = item.aiGenerated ? `<span class="media-ai-tag" title="Grafika wygenerowana przez sztuczną inteligencję">Grafika AI</span>` : '';
         return `
-          <figure class="gallery-card">
+          <figure class="gallery-card"${aspectAttr}>
             <button
               type="button"
               class="media-frame"
@@ -274,7 +278,11 @@
               <span class="media-plate-num" aria-hidden="true">${plateRoman}</span>
               <span class="media-zoom-badge" aria-hidden="true">⤢</span>
             </button>
-            ${item.caption ? `<figcaption class="gallery-card-caption">${escapeHtml(item.caption)}</figcaption>` : ''}
+            ${
+              item.caption || aiTag
+                ? `<figcaption class="gallery-card-caption">${escapeHtml(item.caption)}${aiTag}</figcaption>`
+                : ''
+            }
           </figure>
         `;
       })
@@ -283,10 +291,14 @@
     return `<div class="editorial-gallery" data-count="${countAttr}">${cardsHtml}</div>`;
   }
 
-  function renderPostGallerySection(galleryItems, galleryTitle, mediaCollector) {
+  function renderPostGallerySection(galleryItems, galleryTitle, mediaCollector, options) {
     if (!Array.isArray(galleryItems) || !galleryItems.length) return '';
+    const opts = options || {};
     const beforeCount = mediaCollector.length;
-    const gridHtml = renderGalleryGridMarkup(galleryItems, mediaCollector, { startNum: 1 });
+    const gridHtml = renderGalleryGridMarkup(galleryItems, mediaCollector, {
+      startNum: 1,
+      aiGenerated: Boolean(opts.aiGenerated)
+    });
     const addedCount = mediaCollector.length - beforeCount;
     if (!addedCount) return '';
 
@@ -980,7 +992,11 @@
       lightboxImgEl.alt = item.alt || item.caption || 'Zdjęcie';
     }
     if (lightboxCapEl) {
-      lightboxCapEl.textContent = item.caption || '';
+      const capText = item.caption ? escapeHtml(item.caption) : '';
+      const aiNote = item.aiGenerated
+        ? `<span class="media-ai-tag">Grafika wygenerowana przez AI</span>`
+        : '';
+      lightboxCapEl.innerHTML = `${capText}${aiNote}`;
     }
     if (lightboxCounterEl) {
       lightboxCounterEl.textContent = `${toRoman(idx + 1)} / ${toRoman(total)}`;
@@ -1266,7 +1282,10 @@
         <div class="toc-main">
           <h2 class="toc-title">${escapeHtml(post.title)}<span class="toc-arrow" aria-hidden="true">→</span></h2>
           ${post.excerpt ? `<p class="toc-excerpt">${escapeHtml(post.excerpt)}</p>` : ''}
-          <span class="toc-readtime">${estimateReadTime(post.content)}</span>
+          <div class="toc-meta-foot">
+            <span class="toc-readtime">${estimateReadTime(post.content)}</span>
+            ${post.aiGenerated ? `<span class="ai-pill" title="Tekst przygotowany z udziałem sztucznej inteligencji">Tekst AI</span>` : ''}
+          </div>
         </div>
       </a>
     `;
@@ -1458,7 +1477,7 @@
             .map(
               (p) => `
             <li class="compact-item">
-              <a href="#/wpis/${encodeURIComponent(p.slug)}">${escapeHtml(p.title)}</a>
+              <a href="#/wpis/${encodeURIComponent(p.slug)}">${escapeHtml(p.title)}${p.aiGenerated ? `<span class="ai-pill ai-pill-inline" title="Tekst przygotowany z udziałem sztucznej inteligencji">AI</span>` : ''}</a>
               <time class="compact-date" datetime="${escapeHtml(p.date)}">${formatShortDate(p.date)}</time>
             </li>
           `
@@ -1520,6 +1539,7 @@
           <div class="misc-meta">
             <time datetime="${escapeHtml(item.date)}">${formatShortDate(item.date)}</time>
             <span class="misc-kind">${threadMark(item.kind)}${escapeHtml(item.kind || 'Różności')}</span>
+            ${item.aiGenerated ? `<span class="ai-pill" title="Notatka przygotowana z udziałem sztucznej inteligencji">Tekst AI</span>` : ''}
           </div>
           <div class="misc-body">
             ${item.title ? `<h2 class="misc-title">${escapeHtml(item.title)}</h2>` : ''}
@@ -1638,7 +1658,17 @@
     const articleMedia = [];
     const parsed = renderMarkdown(post.content, articleMedia);
     const proseHtml = applyAutoGlossary(parsed.html);
-    const galleryHtml = renderPostGallerySection(post.gallery, post.galleryTitle, articleMedia);
+    const galleryHtml = renderPostGallerySection(post.gallery, post.galleryTitle, articleMedia, {
+      aiGenerated: Boolean(post.galleryAiGenerated)
+    });
+    const aiBannerHtml = post.aiGenerated
+      ? `
+          <div class="ai-disclosure-banner" role="note" aria-label="Informacja o udziale sztucznej inteligencji">
+            <span class="ai-disclosure-badge">AI</span>
+            <span>${escapeHtml(post.aiNote || 'Wpis przygotowany z udziałem sztucznej inteligencji (AI).')}</span>
+          </div>
+        `
+      : '';
     const soundtrackHtml =
       post.soundtrack && post.soundtrack.title
         ? `
@@ -1684,6 +1714,7 @@
           <h1 class="article-title">${escapeHtml(post.title)}</h1>
           ${post.excerpt ? `<p class="article-standfirst">${escapeHtml(post.excerpt)}</p>` : ''}
           ${soundtrackHtml}
+          ${aiBannerHtml}
         </header>
 
         ${

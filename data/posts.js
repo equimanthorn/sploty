@@ -123,15 +123,17 @@ window.BLOG_POSTS = [
     title: 'Dziki człowiek zimy — od masek rytualnych Europy po „Under the Sign of the Black Mark”',
     date: '2026-11-29',
     category: 'Północ',
+    aiGenerated: true,
+    galleryAiGenerated: true,
     excerpt:
-      'Co łączy archaiczne zimowe maszkary Europy — Turonia, Krampusa, Kukeri i tańce jelenia z cyklu Wilder Mann — z teatralną grozą okładki Bathory z 1987 roku.',
+      'Co łączy archaiczne zimowe maszkary Europy — Turonia, Krampusa, Kukeri, tańce jelenia, Tschäggättä i Mamuthones z cyklu Wilder Mann — z teatralną grozą okładki Bathory z 1987 roku.',
     soundtrack: {
       artist: 'Bathory',
       title: 'Under the Sign of the Black Mark (1987)',
       url: 'https://www.youtube.com/results?search_query=Bathory+Under+the+Sign+of+the+Black+Mark'
     },
     content: `
-Kiedy francuski fotograf **Charles Fréger** przemierzał Europę, dokumentując przedchrześcijańskie obrzędy zimowe w cyklu *Wilder Mann*, odkrył uderzającą ciągłość formy: od polskich pól po Alpy, Bałkany i Karpaty człowiek od tysiącleci nakładał na siebie futro, róg, kość i dzwonki, by na chwilę przestać być jednostką, a stać się **żywym ucieleśnieniem zimy**.
+Kiedy francuski fotograf **Charles Fréger** przemierzał Europę, dokumentując przedchrześcijańskie obrzędy zimowe w cyklu *Wilder Mann*, odkrył uderzającą ciągłość formy: od polskich pól po Alpy, Bałkany, Karpaty i Sardynię człowiek od tysiącleci nakładał na siebie futro, róg, kość i dzwonki, by na chwilę przestać być jednostką, a stać się **żywym ucieleśnieniem zimy**.
 
 Te same archetypy — bez ludowego uśmiechu, wyjęte z tłumu i postawione samotnie wobec mgły — uderzają tą samą pierwotną powagą, którą w 1987 roku uchwycił Gunnar Silins na scenie Królewskiej Opery w Sztokholmie, fotografując Leifa Ehrnborga na okładkę ***Under the Sign of the Black Mark*** zespołu **Bathory**.
 
@@ -143,30 +145,48 @@ Współczesna kultura traktuje maskę jako przebranie. W tradycji archaicznej ma
 - **Krampus i Perchten** — alpejskie figury w koźlich futrach i rzeźbionych maskach z rogami koziorożca, niosące ciężar spiżowych dzwonów.
 - **Kukeri** — monumentalne, futrzane sylwetki z Bałkanów, wypędzające zimowe duchy rytmicznym brzękiem miedzi i brązu.
 - **Duch Jelenia (*Cerbul*)** — postać na granicy lasu, kości i poroża, najbliższa szamańskiej figurze *Equimanthorn*.
+- **Tschäggättä** — dzikie zimowe postaci ze szwajcarskiej doliny Lötschental w surowych maskach z modrzewiowego drewna, niegarbowanych futrach i z ciężkim krowim dzwonem (*Treichel*).
+- **Mamuthones** — milczące, posągowe figury z sardyńskiej Mamoiady w sczernionych drewnianych maskach (*visera*), czarnych kożuchach *mastruca* i uprzężach z brązowych dzwonów (*sa carriga*).
 
 > Groza okładki *Under the Sign of the Black Mark* nie bierze się z taniego horroru — bierze się z ciszy, ciężaru kości i teatralnego światła, które zamienia ludzkie ciało w posąg z innego porządku czasu.
 
 ---
 
-Poniżej cztery studyjne portrety zrealizowane w surowej, etnograficznej estetyce zimowego pleneru — na styku cyklu *Wilder Mann* i północnej wyobraźni Bathory.
+Poniżej sześć studyjnych portretów zrealizowanych przez sztuczną inteligencję w surowej, etnograficznej estetyce zimowego pleneru — na styku cyklu *Wilder Mann* i północnej wyobraźni Bathory.
 `,
     galleryTitle: 'Galeria · Wilder Mann — Maszkary Zimy',
     gallery: [
       {
         src: 'images/wilder-turon.jpg',
-        caption: 'Turoń — słowiańska maszkara zimowa w kożuchu, rzeźbionej masce byka i żelaznych dzwonkach na zamglonym polu'
+        caption: 'Turoń — słowiańska maszkara zimowa w kożuchu, rzeźbionej masce byka i żelaznych dzwonkach na zamglonym polu',
+        aiGenerated: true
       },
       {
         src: 'images/wilder-krampus.jpg',
-        caption: 'Krampus / Perchten — alpejska figura w koźlich skórach, drewnianej masce z rogami koziorożca i pasie dzwonów'
+        caption: 'Krampus / Perchten — alpejska figura w koźlich skórach, drewnianej masce z rogami koziorożca i pasie dzwonów',
+        aiGenerated: true
       },
       {
         src: 'images/wilder-kukeri.jpg',
-        caption: 'Kukeri — monumentalna bałkańska sylwetka w długim czarno-siwym futrze i stożkowej masce z rogami'
+        caption: 'Kukeri — monumentalna bałkańska sylwetka w długim czarno-siwym futrze i stożkowej masce z rogami',
+        aiGenerated: true
       },
       {
         src: 'images/wilder-jelen.jpg',
-        caption: 'Duch Jelenia (Cerbul) — szamańska figura z czaszką, porożem, słomą i surową wełną na północnym wrzosowisku'
+        caption: 'Duch Jelenia (Cerbul) — szamańska figura z czaszką, porożem, słomą i surową wełną na północnym wrzosowisku',
+        aiGenerated: true
+      },
+      {
+        src: 'images/wilder-tschaggatta.jpg',
+        caption: 'Tschäggättä — szwajcarska figura z doliny Lötschental w masce z modrzewia, owczych skórach i żelaznym dzwonie Treichel',
+        aspect: 'portrait',
+        aiGenerated: true
+      },
+      {
+        src: 'images/wilder-mamuthones.jpg',
+        caption: 'Mamuthones — sardyńska postać z Mamoiady w sczernionej drewnianej masce visera, futrze mastruca i pasach z dzwonów',
+        aspect: 'portrait',
+        aiGenerated: true
       }
     ]
   },
@@ -175,6 +195,8 @@ Poniżej cztery studyjne portrety zrealizowane w surowej, etnograficznej estetyc
     title: 'Architektura władzy — grody, dębowe wały i narodziny państwa Piastów',
     date: '2026-11-22',
     category: 'Piastowie',
+    aiGenerated: true,
+    galleryAiGenerated: true,
     excerpt:
       'Jak w ciągu dwóch pokoleń na nizinie wielkopolskiej wyrosła sprawna machina państwowa: dendrochronologia, wały hakowe, drużyna książęca i północne sploty.',
     soundtrack: {
@@ -228,6 +250,8 @@ Zjazd Gnieźnieński w roku 1000, wręczenie Bolesławowi Chrobremu kopii **Wł�
     title: 'Cisza pod ścianą dźwięku — o przestrzeni w black metalu',
     date: '2026-11-21',
     category: 'Muzyka',
+    aiGenerated: true,
+    galleryAiGenerated: true,
     excerpt:
       'Dlaczego najbardziej surowe, przesterowane nagrania black metalowe potrafią działać na słuchacza jak medytacja, a nie jak hałas.',
     soundtrack: {
@@ -279,6 +303,7 @@ Dobry album z obu tych światów wymaga tego samego, czego wymaga trudny esej fi
     title: 'Granice opisu — czego język formalny nie potrafi domknąć',
     date: '2026-11-16',
     category: 'Filozofia',
+    aiGenerated: true,
     excerpt:
       'Między precyzją traktatu a wieloznacznością potocznego zdania kryje się przestrzeń, z której biorą się najciekawsze pytania.',
     soundtrack: {
@@ -307,6 +332,7 @@ Złożone myśli nie muszą być mętne, ale rzadko dają się zamknąć w jedny
     title: 'Słowa, które myślą za nas — metafory w języku technologii',
     date: '2026-11-10',
     category: 'Język',
+    aiGenerated: true,
     excerpt:
       '„Chmura”, „strumień”, „pamięć”, „halucynacja” — niewinne zapożyczenia, które po cichu narzucają sposób rozumienia maszyn.',
     content: `
@@ -332,6 +358,7 @@ Zanim zaczniemy spierać się o rozwiązanie, warto przyjrzeć się słowom, w k
     title: 'Architektura prostoty — dlaczego zwykły tekst przetrwa kolejne dekady',
     date: '2026-11-04',
     category: 'Technologia',
+    aiGenerated: true,
     excerpt:
       'Formaty zamknięte i rozbudowane platformy znikają co kilka lat. Czysty tekst, HTML i prosty system plików okazują się zadziwiająco odporne na czas.',
     content: `
@@ -363,6 +390,7 @@ window.MISCELLANEA = [
   {
     date: '2026-11-22',
     kind: 'Historia',
+    aiGenerated: true,
     title: 'Denar „Princes Polonie” i pierwsze imię kraju',
     text: 'Wybity na przełomie X i XI wieku srebrny denar Bolesława Chrobrego z legendą **PRINCES POLONIE** jest jednym z najstarszych materialnych świadectw nazwy naszego kraju — a jednocześnie manifestem suwerennej władzy wyrytym w metalu dla świata, który wciąż liczył wartość przede wszystkim na wadze srebra.',
     source: 'Numizmatyka wczesnopiastowska · ok. 1000 r.'
@@ -370,6 +398,7 @@ window.MISCELLANEA = [
   {
     date: '2026-11-21',
     kind: 'Historia',
+    aiGenerated: true,
     title: 'Ibrahim ibn Jakub o kraju Mieszka (965/966)',
     text: 'Relacja sefardyjskiego podróżnika z Tortosy jest jak okno otwarte prosto w środek X wieku: opisuje kraj rozległy, bogaty w żywność, miód i pola orne, chroniony bagnami i grodami, z podatkami pobieranymi w odważnikach handlowych na utrzymanie książęcej drużyny.',
     source: 'Relacja Ibrahima ibn Jakuba z podróży do krajów słowiańskich'
@@ -377,6 +406,7 @@ window.MISCELLANEA = [
   {
     date: '2026-11-21',
     kind: 'Mitologia',
+    aiGenerated: true,
     title: 'Huginn, Muninn i nici Urðr',
     text: 'Dwa kruki Odyna — **Huginn** (*Myśl*, runa ᚺ) i **Muninn** (*Pamięć*, runa ᛗ) — codziennie oblatują świat i wracają z wieściami. W *Grímnismál* Odyn wyznaje, że bardziej niż utraty Myśli obawia się, że nie wróci Pamięć. Każdy dziennik notatek jest próbą zatrzymania obu.',
     source: 'Edda poetycka · Grímnismál (zwrotka 20)'
@@ -384,6 +414,7 @@ window.MISCELLANEA = [
   {
     date: '2026-11-20',
     kind: 'Etymologia',
+    aiGenerated: true,
     title: 'Silva rerum i miscellanea',
     text: 'Staropolskie *silva rerum* („las rzeczy”) było domową księgą, do której wpisywano wszystko naraz: cytaty, receptury, komentarze polityczne i rodzinne zapiski. Współczesny blog personalny jest jej bezpośrednim spadkobiercą.',
     source: 'Notatka na marginesie'
@@ -391,6 +422,7 @@ window.MISCELLANEA = [
   {
     date: '2026-11-18',
     kind: 'Odsłuch',
+    aiGenerated: true,
     title: 'Dysonans jako architektura, nie efekt',
     text: 'Wracając do późnego death metalu i awangardowego black metalu, najlepiej słychać różnicę między dysonansem użytym dla samego szoku a dysonansem, który buduje napięcie harmoniczne na całej długości utworu.',
     source: 'Wieczorne odsłuchy'
@@ -398,6 +430,7 @@ window.MISCELLANEA = [
   {
     date: '2026-11-12',
     kind: 'Cytat',
+    aiGenerated: true,
     title: 'Granice mojego języka',
     text: '„Granice mego języka oznaczają granice mego świata.” — zdanie powtarzane tak często, że łatwo zapomnieć, jak bardzo dotyczy dziś również języków programowania i interfejsów.',
     source: 'Ludwig Wittgenstein, Tractatus Logico-Philosophicus (5.6)'
@@ -405,6 +438,7 @@ window.MISCELLANEA = [
   {
     date: '2026-11-06',
     kind: 'Technologia',
+    aiGenerated: true,
     title: 'Narzędzia, które nie krzyczą',
     text: 'Najlepsze narzędzia tekstowe znikają w chwili, gdy zaczynasz pisać. Im mniej przycisków walczy o wzrok na ekranie, tym dłużej utrzymuje się ciągłość myśli.',
     source: 'Zapiski warsztatowe'
