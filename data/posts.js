@@ -119,6 +119,58 @@ Na gruncie rozporządzenia RODO przysługuje Ci prawo dostępu do swoich danych,
 
 window.BLOG_POSTS = [
   {
+    slug: 'dziki-czlowiek-zimy-wilder-mann-bathory',
+    title: 'Dziki człowiek zimy — od masek rytualnych Europy po „Under the Sign of the Black Mark”',
+    date: '2026-11-29',
+    category: 'Północ',
+    excerpt:
+      'Co łączy archaiczne zimowe maszkary Europy — Turonia, Krampusa, Kukeri i tańce jelenia z cyklu Wilder Mann — z teatralną grozą okładki Bathory z 1987 roku.',
+    soundtrack: {
+      artist: 'Bathory',
+      title: 'Under the Sign of the Black Mark (1987)',
+      url: 'https://www.youtube.com/results?search_query=Bathory+Under+the+Sign+of+the+Black+Mark'
+    },
+    content: `
+Kiedy francuski fotograf **Charles Fréger** przemierzał Europę, dokumentując przedchrześcijańskie obrzędy zimowe w cyklu *Wilder Mann*, odkrył uderzającą ciągłość formy: od polskich pól po Alpy, Bałkany i Karpaty człowiek od tysiącleci nakładał na siebie futro, róg, kość i dzwonki, by na chwilę przestać być jednostką, a stać się **żywym ucieleśnieniem zimy**.
+
+Te same archetypy — bez ludowego uśmiechu, wyjęte z tłumu i postawione samotnie wobec mgły — uderzają tą samą pierwotną powagą, którą w 1987 roku uchwycił Gunnar Silins na scenie Królewskiej Opery w Sztokholmie, fotografując Leifa Ehrnborga na okładkę ***Under the Sign of the Black Mark*** zespołu **Bathory**.
+
+## Maska jako zniesienie tożsamości
+
+Współczesna kultura traktuje maskę jako przebranie. W tradycji archaicznej maska z drewna, skóry i czaszki działa odwrotnie: nie zakrywa człowieka, lecz **odsłania siłę starszą od niego**.
+
+- **Turoń** — słowiańska i polska maszkara rogatego byka w kożuchu, symbolizująca żywotność, mrok przesilenia i powrót cyklu przyrody.
+- **Krampus i Perchten** — alpejskie figury w koźlich futrach i rzeźbionych maskach z rogami koziorożca, niosące ciężar spiżowych dzwonów.
+- **Kukeri** — monumentalne, futrzane sylwetki z Bałkanów, wypędzające zimowe duchy rytmicznym brzękiem miedzi i brązu.
+- **Duch Jelenia (*Cerbul*)** — postać na granicy lasu, kości i poroża, najbliższa szamańskiej figurze *Equimanthorn*.
+
+> Groza okładki *Under the Sign of the Black Mark* nie bierze się z taniego horroru — bierze się z ciszy, ciężaru kości i teatralnego światła, które zamienia ludzkie ciało w posąg z innego porządku czasu.
+
+---
+
+Poniżej cztery studyjne portrety zrealizowane w surowej, etnograficznej estetyce zimowego pleneru — na styku cyklu *Wilder Mann* i północnej wyobraźni Bathory.
+`,
+    galleryTitle: 'Galeria · Wilder Mann — Maszkary Zimy',
+    gallery: [
+      {
+        src: 'images/wilder-turon.jpg',
+        caption: 'Turoń — słowiańska maszkara zimowa w kożuchu, rzeźbionej masce byka i żelaznych dzwonkach na zamglonym polu'
+      },
+      {
+        src: 'images/wilder-krampus.jpg',
+        caption: 'Krampus / Perchten — alpejska figura w koźlich skórach, drewnianej masce z rogami koziorożca i pasie dzwonów'
+      },
+      {
+        src: 'images/wilder-kukeri.jpg',
+        caption: 'Kukeri — monumentalna bałkańska sylwetka w długim czarno-siwym futrze i stożkowej masce z rogami'
+      },
+      {
+        src: 'images/wilder-jelen.jpg',
+        caption: 'Duch Jelenia (Cerbul) — szamańska figura z czaszką, porożem, słomą i surową wełną na północnym wrzosowisku'
+      }
+    ]
+  },
+  {
     slug: 'architektura-wladzy-grody-waly-panstwo-piastow',
     title: 'Architektura władzy — grody, dębowe wały i narodziny państwa Piastów',
     date: '2026-11-22',
@@ -201,7 +253,26 @@ Jeśli black metal operuje często przestrzenią, chłodem i hipnotyczną powtar
 ---
 
 Dobry album z obu tych światów wymaga tego samego, czego wymaga trudny esej filozoficzny: uwagi i gotowości na początkowy opór.
-`
+`,
+    galleryTitle: 'Galeria · Teatr cienia i Północy (w duchu Bathory)',
+    gallery: [
+      {
+        src: 'images/bathory-straznik-opery.jpg',
+        caption: 'Strażnik Czarnego Znaku — scena w świetle reflektorów i mgły operowej (inspiracja: Under the Sign of the Black Mark)'
+      },
+      {
+        src: 'images/bathory-volva-rytual.jpg',
+        caption: 'Völva w cieniu kolumn — rytualny portret z porożem i kadzielnicą (duch Equimanthorn i Woman of Dark Desires)'
+      },
+      {
+        src: 'images/bathory-dziki-gon.jpg',
+        caption: 'Dziki Gon nad czarnym lasem — nordycki romantyzm burzy (inspiracja: Blood Fire Death / Peter Nicolai Arbo)'
+      },
+      {
+        src: 'images/bathory-stos-nad-fiordem.jpg',
+        caption: 'Stos pogrzebowy nad fiordem — zmierzch epoki (inspiracja: Hammerheart / Frank Dicksee i Kristian Wåhlin)'
+      }
+    ]
   },
   {
     slug: 'granice-opisu-i-urok-niejasnosci',
