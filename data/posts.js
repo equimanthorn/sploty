@@ -144,7 +144,7 @@ Współczesna kultura traktuje maskę jako przebranie. W tradycji archaicznej ma
 - **Turoń** — słowiańska i polska maszkara rogatego byka w kożuchu, symbolizująca żywotność, mrok przesilenia i powrót cyklu przyrody.
 - **Krampus i Perchten** — alpejskie figury w koźlich futrach i rzeźbionych maskach z rogami koziorożca, niosące ciężar spiżowych dzwonów.
 - **Kukeri** — monumentalne, futrzane sylwetki z Bałkanów, wypędzające zimowe duchy rytmicznym brzękiem miedzi i brązu.
-- **Duch Jelenia (*Cerbul*)** — postać na granicy lasu, kości i poroża, najbliższa szamańskiej figurze *Equimanthorn*.
+- **Duch Jelenia (Cerbul)** — postać na granicy lasu, kości i poroża, najbliższa szamańskiej figurze *Equimanthorn*.
 - **Tschäggättä** — dzikie zimowe postaci ze szwajcarskiej doliny Lötschental w surowych maskach z modrzewiowego drewna, niegarbowanych futrach i z ciężkim krowim dzwonem (*Treichel*).
 - **Mamuthones** — milczące, posągowe figury z sardyńskiej Mamoiady w sczernionych drewnianych maskach (*visera*), czarnych kożuchach *mastruca* i uprzężach z brązowych dzwonów (*sa carriga*).
 
