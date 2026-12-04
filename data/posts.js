@@ -119,6 +119,73 @@ Na gruncie rozporządzenia RODO przysługuje Ci prawo dostępu do swoich danych,
 
 window.BLOG_POSTS = [
   {
+    slug: 'de-profundis-vader-trzy-glosy-z-glebokosci',
+    title: 'Trzy głosy z głębokości — analiza tekstów „De Profundis” zespołu Vader pod kątem autorów',
+    date: '2026-11-29',
+    category: 'Muzyka',
+    aiGenerated: true,
+    aiNote: 'Esej analityczny przygotowany z udziałem sztucznej inteligencji (AI).',
+    excerpt:
+      'Dlaczego drugi album studyjny Vader z 1995 roku nie brzmi jak jednorodny manifest death metalowy, lecz jak polifonia trzech autorów: ezoteryka Pawła Wasilewskiego, buntownika Piotra Wiwczarka i postmodernisty Pawła Frelika.',
+    soundtrack: {
+      artist: 'Vader',
+      title: 'De Profundis (1995)',
+      url: 'https://www.youtube.com/results?search_query=Vader+De+Profundis+1995+full+album'
+    },
+    content: `
+Warstwa tekstowa ***De Profundis*** (1995) — drugiego albumu studyjnego olsztyńskiego **Vader** — pozostaje jednym z najciekawszych zjawisk w polskim death metalu lat dziewięćdziesiątych właśnie dlatego, że **nie wyszła spod jednego pióra**. Dziewięć kompozycji z podstawowego wydania płyty dzieli się między **trzech autorów**, z których każdy wnosi własny słownik, odmienną tradycję intelektualną i inny rodzaj ciemności.
+
+- **Paweł Wasilewski (5 utworów):** *An Act of Darkness*, *Incarnation*, *Sothis*, *Of Moon, Blood, Dream and Me*, *Vision and the Voice*.
+- **Piotr „Peter” Wiwczarek (3 utwory):** *Blood of Kingu*, *Revolt*, *Reborn in Flames*.
+- **Paweł Frelik (1 utwór):** *Silent Empire*.
+
+Rozdzielenie tekstów według autorstwa odsłania zaskakująco precyzyjną konstrukcję — pod powierzchnią jednolitej, brutalnej ściany gitar kryją się trzy odrębne światy, które na osi albumu układają się w spójne zejście „z głębokości”.
+
+## 1. Paweł Wasilewski — mistyka otchłani, magia enochiańska i rozpad „ja”
+
+Paweł Wasilewski (bliski współpracownik zespołu z okresu *The Ultimate Incantation* i minialbumu *Sothis*) tworzy **ezoteryczno-gnostycki rdzeń płyty**. Jego teksty nie operują schematycznym horrorem ani powierzchownym bluźnierstwem; przypominają raczej hermetyczne zapisy wizji, zakorzenione w **magii enochiańskiej** (John Dee i Edward Kelley), **Kabale** oraz **thelemie Aleistera Crowleya**.
+
+- ***An Act of Darkness*** — utwór osadzony wokół 10. Eteru (*ZAX*), w tradycji enochiańskiej i crowleyowskiej utożsamianego z Otchłanią i demonem rozproszenia (Choronzonem). Obraz zaćmienia i „pustego Boga” (*black hole empty God*) czyni z aktu ciemności nie zwykłe zło, lecz zniesienie fałszywego światła i konfrontację z absolutną pustką.
+- ***Vision and the Voice*** — tytuł nawiązuje bezpośrednio do słynnego traktatu Crowleya *The Vision and the Voice* (*Liber CDXVIII* / 418), zapisującego jego wizje trzydziestu Eterów z 1909 roku na algierskiej pustyni. Centralnym punktem tekstu jest kabalistyczna **Daath** (*„My throat is DAATH”*) — ukryta sefira Otchłani na Drzewie Życia, symbolizująca wiedzę graniczną, za którą płaci się ogołoceniem i rozpadem ego.
+- ***Sothis*** — starogrecka nazwa **Syriusza**, kluczowej gwiazdy kosmologii egipskiej i okultystycznej. Wasilewski łączy tu zimną, nieludzką architekturę gwiazd z lovecraftiańską grozą poznawczą: powracające pytanie *„Who am I?”* jest zapisem rozpuszczania się ludzkiej tożsamości wobec starszego od niej kosmosu.
+- ***Incarnation*** — odwrócenie wektora z *Sothis*: zamiast spojrzenia w gwiazdy mamy zejście w materię. Ciało nie jawi się tu jako świątynia, lecz jako krucha, skażona powłoka, w którą wstępuje przedwieczna świadomość.
+- ***Of Moon, Blood, Dream and Me*** — najbardziej oniryczny i transgresyjny utwór albumu, splatający cielesną fizjologię (krew, sen, nasienie) z językiem astralnym (czakry, „dzieci księżyca”). Podmiot działa jak nocny byt przenikający podświadomość śpiącego.
+
+> Rys autorski Wasilewskiego to pisanie z samego wnętrza doświadczenia granicznego: jego groza jest introwertyczna, rytualna i klaustrofobiczna — nawet gdy sięga gwiazd, polem bitwy pozostaje ludzka świadomość na progu Otchłani.
+
+## 2. Piotr „Peter” Wiwczarek — krew buntu, mit mezopotamski i ogień zagłady
+
+Tam, gdzie Wasilewski pogrąża się w hermetycznej symbolice, lider Vader otwiera przestrzeń **surowego buntu, mitologii starożytnej i totalnej katastrofy**. W jego trzech tekstach słychać wyraźnie rękę kompozytora i wokalisty: fraza jest krótsza, bardziej uderzeniowa, podporządkowana akcentom rytmicznym i fizycznej ekspresji głosu.
+
+- ***Blood of Kingu*** — najbardziej mitotwórczy tekst Wiwczarka na albumie. Sięga do babilońskiego eposu stworzenia **Enûma Eliš** (przefiltrowanego przez popularny w metalu lat 90. krąg *Simon Necronomicon* i *The Magan Text*): po klęsce Tiamat ludzkość została ulepiona z krwi jej wodza **Kingu**. Wiwczarek wyciąga z tego mitu wniosek niemal prometejski — skoro w człowieku płynie krew pokonanego bóstwa chaosu, ziarno buntu przeciw Starszym Bogom jest wpisane w samą naszą naturę.
+- ***Revolt*** — bezpośrednie rozwinięcie tej intuicji, już bez mitologicznego kostiumu. Zwarty, gwałtowny manifest odrzucenia dogmatu, narzuconej świętości i duchowego zniewolenia.
+- ***Reborn in Flames*** — finał albumu przesuwa perspektywę z dawnych tablic glinianych w stronę **postapokaliptycznej zagłady**. Zamiast rytuału mamy konkretne obrazy opadu nuklearnego, skażenia i odwróconej eschatologii: oczekiwany zbawiciel nie przychodzi, a ze spalonej ziemi podnosi się niszczycielski „Exterminator”.
+
+Rys autorski Wiwczarka to **pozycja woli, siły i konfrontacji**. Jeśli Wasilewski jest mistykiem rozpadającym się w Otchłani, to Wiwczarek pozostaje wojownikiem i kronikarzem upadku imperiów — najbliższym klasycznej tradycji Slayera i Morbid Angel.
+
+## 3. Paweł Frelik — postmodernistyczny spisek i podziemie wydziedziczonych
+
+Choć Paweł Frelik (dziś uznany literaturoznawca i badacz fantastyki oraz kultury amerykańskiej, współpracujący z Vaderem także później przy *Litany*) jest autorem zaledwie jednego tekstu na płycie, to właśnie jego ***Silent Empire*** **otwiera cały album** — i stanowi najbardziej nieoczywisty literacko moment *De Profundis*.
+
+Tekst czerpie bezpośrednio z postmodernistycznej powieści **Thomasa Pynchona *49 idzie pod młotek*** (*The Crying of Lot 49*, 1966) oraz motywu **Trystero** — ukrytego, podziemnego systemu pocztowego działającego równolegle pod powierzchnią oficjalnego świata.
+
+- Frelik kreśli obraz „bezprzestrzennego królestwa” i „ponadczasowej domeny wydziedziczonych” (*disinherited ones*), którzy zamiast jawnego szturmu wybierają **ciszę, ukrycie i cichą subwersję** (*„All that is hidden and hushed serves our quest”*).
+- Powstaje tu uderzający paradoks otwarcia płyty death metalowej: na tle jednego z najbardziej agresywnych riffów w dyskografii Vader słyszymy chłodną, paranoiczną pochwałę milczenia i równoległego porządku.
+
+## Synteza: architektura trzech głębi
+
+Łacińskie ***De profundis*** („Z głębokości”) działa na płycie z 1995 roku jak **trzystopniowe zejście**, w którym różnice między autorami nie rozbijają całości, lecz budują jej dramaturgię:
+
+1. **Próg zewnętrzny (Paweł Frelik — *Silent Empire*):** wycofanie z powierzchownego zgiełku świata do cichego podziemia wydziedziczonych.
+2. **Zejście wewnętrzne (Paweł Wasilewski — 5 utworów):** przekroczenie granic snu, ciała, gwiazd i kabalistycznej Otchłani (*Daath* / *ZAX*).
+3. **Erupcja i finał (Piotr Wiwczarek — 3 utwory):** przebudzenie pierwotnego buntu zapisanego we krwi Kingu i spalenie starego porządku w ogniu zagłady.
+
+---
+
+Właśnie ten nieoczekiwany splot — **postmodernistycznej prozy**, **hermetycznej magii XX wieku** oraz **surowego mitu buntu** — sprawił, że teksty *De Profundis* zachowały swoją siłę i gęstość znacznie dłużej niż większość schematycznych manifestów death metalowych z połowy lat dziewięćdziesiątych.
+`
+  },
+  {
     slug: 'dziki-czlowiek-zimy-wilder-mann-bathory',
     title: 'Dziki człowiek zimy — od masek rytualnych Europy po „Under the Sign of the Black Mark”',
     date: '2026-11-29',
@@ -144,7 +211,7 @@ Współczesna kultura traktuje maskę jako przebranie. W tradycji archaicznej ma
 - **Turoń** — słowiańska i polska maszkara rogatego byka w kożuchu, symbolizująca żywotność, mrok przesilenia i powrót cyklu przyrody.
 - **Krampus i Perchten** — alpejskie figury w koźlich futrach i rzeźbionych maskach z rogami koziorożca, niosące ciężar spiżowych dzwonów.
 - **Kukeri** — monumentalne, futrzane sylwetki z Bałkanów, wypędzające zimowe duchy rytmicznym brzękiem miedzi i brązu.
-- **Duch Jelenia** (Cerbul) — postać na granicy lasu, kości i poroża, najbliższa szamańskiej figurze *Equimanthorn*.
+- **Duch Jelenia (*Cerbul*)** — postać na granicy lasu, kości i poroża, najbliższa szamańskiej figurze *Equimanthorn*.
 - **Tschäggättä** — dzikie zimowe postaci ze szwajcarskiej doliny Lötschental w surowych maskach z modrzewiowego drewna, niegarbowanych futrach i z ciężkim krowim dzwonem (*Treichel*).
 - **Mamuthones** — milczące, posągowe figury z sardyńskiej Mamoiady w sczernionych drewnianych maskach (*visera*), czarnych kożuchach *mastruca* i uprzężach z brązowych dzwonów (*sa carriga*).
 
@@ -468,13 +535,28 @@ window.GLOSSARY = {
   'Tremolo':
     'Technika bardzo szybkiego kostkowania pojedynczych dźwięków lub interwałów na gitarze, tworząca w black metalu jednorodną, hipnotyczną ścianę brzmienia.',
   'silva rerum':
-    'Staropolski „las rzeczy” — domowa księga szlachecka łącząca zapiski historyczne, cytaty, mowy i notatki codzienne.'
+    'Staropolski „las rzeczy” — domowa księga szlachecka łącząca zapiski historyczne, cytaty, mowy i notatki codzienne.',
+  'Enûma Eliš':
+    'Babiloński epos kosmogoniczny („Gdy na wysokościach…”), opisujący walkę Marduka z Tiamat i stworzenie człowieka z krwi jej wodza Kingu.',
+  'Daath':
+    'W Kabale i thelemie ukryta „nie-sefira” Wiedzy zawieszona nad Otchłanią na Drzewie Życia — próg między światem rozumu a najwyższą triadą.',
+  'Sothis':
+    'Starogrecka nazwa Syriusza (egip. Sopdet), najjaśniejszej gwiazdy nieba, kluczowej dla egipskiego kalendarza wylewów Nilu i nowożytnej ezoteryki.',
+  'Trystero':
+    'Tajny, podziemny system pocztowy z powieści Thomasa Pynchona „49 idzie pod młotek” (1966), symbolizujący równoległą rzeczywistość wydziedziczonych.'
 };
 
 /**
  * Biblioteka i Płytoteka (#/biblioteka) — polecane książki, płyty i źródła historyczne.
  */
 window.LIBRARY_ITEMS = [
+  {
+    kind: 'Płyty',
+    author: 'Vader',
+    title: 'De Profundis',
+    year: '1995',
+    note: 'Klasyk polskiego death metalu: bezkompromisowa precyzja riffu i rzadka na scenie polifonia tekstowa (Wasilewski, Wiwczarek, Frelik).'
+  },
   {
     kind: 'Książki',
     author: 'Przemysław Urbańczyk',
