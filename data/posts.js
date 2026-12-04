@@ -35,8 +35,7 @@ window.SITE_CONFIG = {
     updated: '2026-11-27',
     listening: {
       title: 'Bathory — Blood Fire Death / Hammerheart',
-      note: 'Surowy epos Północy i wczesne zalążki viking metalu.',
-      url: 'https://www.youtube.com/results?search_query=Bathory+Hammerheart'
+      note: 'Surowy epos Północy i wczesne zalążki viking metalu.'
     },
     reading: {
       title: 'Przemysław Urbańczyk — Mieszko Pierwszy Tajemniczy',
@@ -119,6 +118,101 @@ Na gruncie rozporządzenia RODO przysługuje Ci prawo dostępu do swoich danych,
 
 window.BLOG_POSTS = [
   {
+    slug: 'bathory-hammerheart-narodziny-eposu-polnocy',
+    title: 'Hammerheart — jak Quorthon zamienił black metal w północny epos',
+    date: '2026-12-04',
+    category: 'Muzyka',
+    aiGenerated: true,
+    aiNote: 'Esej oraz towarzysząca mu galeria wariacji okładkowych zostały przygotowane z udziałem sztucznej inteligencji (AI).',
+    galleryAiGenerated: true,
+    excerpt:
+      'W kwietniu 1990 roku Bathory porzuciło zawrotne tempo pierwszych płyt na rzecz surowego, monumentalnego eposu o odchodzącym świecie Północy. O muzyce, szorstkiej szczerości nagrań i malarskiej sile „The Funeral of a Viking”.',
+    soundtrack: {
+      artist: 'Bathory',
+      title: 'Hammerheart (1990)'
+    },
+    content: `
+Kiedy w kwietniu 1990 roku ukazał się piąty album **Bathory**, scena ekstremalnego metalu nie miała jeszcze nawet nazwy na to, co właśnie usłyszała. Zaledwie trzy lata po diabolicznej, dusznej nawałnicy *Under the Sign of the Black Mark* i dwa lata po przełomowym *Blood Fire Death* **Quorthon** wykonał gest o rzadkiej odwadze artystycznej: spowolnił tempa, rozciągnął kompozycje do dziesięciu minut, zastąpił jadowity skrzek chropowatym, czystym śpiewem i postawił podwaliny pod zjawisko nazwane później **viking metalem**.
+
+***Hammerheart*** nie jest jednak pompatyczną operą kostiumową. Jego siła nie wynika ze sterylnej wirtuozerii, lecz z surowej, niemal samotniczej powagi, która brzmi jak wiatr bijący o drewniany kadłub.
+
+## Architektura przestrzeni i niedoskonałości
+
+Album zarejestrowano w skromnych warunkach sztokholmskiego Heavenshore Studio, gdzie Quorthon (wspierany przez Kothaara na basie i Vvorntha na perkusji) sam spajał w jedną całość przesterowane, masywne riffy, wielośladowe chóry, gitary akustyczne oraz szum fal i trzask ognia.
+
+Właśnie ta szorstkość produkcji okazała się jego największym atutem:
+
+- **Chropowaty wokal** — Quorthon nie miał klasycznie wyszkolonego głosu; jego niepewność, lekkie załamania i chrapliwy patos sprawiają, że śpiew brzmi nie jak popis aktora, lecz jak prawdziwa pieśń żałobna nad brzegiem fiordu.
+- **Rozmach formy** — powtarzalne, marszowe riffy działają niemal hipnotycznie; budują poczucie ciężaru kamienia i bezkresu otwartego morza.
+- **Kontrast ciszy i ściany gitar** — akustyczne pasaże i odgłosy natury pozwalają muzyce oddychać, dzięki czemu powrót ciężkich akordów ma skalę przypływu.
+
+> Wiele późniejszych zespołów próbowało powtórzyć *Hammerheart* z udziałem pełnych orkiestr i perfekcyjnego brzmienia — i właśnie ta perfekcja odbierała im duszę. U Bathory czuje się mróz, dym i chropowate drewno.
+
+## Siedem pieśni odchodzącego świata
+
+Podstawowy program płyty tworzy siedem rozbudowanych utworów domkniętych krótkim, wietrznym *Outro* — i układa się w spójną opowieść o pamięci, wierności przodkom i nieuchronnym zmierzchu starego porządku:
+
+1. ***Shores in Flames*** (11:07) — monumentalne otwarcie przy szumie fal; wypłynięcie drakkarów w nieznane i pożegnanie brzegu.
+2. ***Valhalla*** (9:33) i ***Baptised in Fire and Ice*** (7:57) — serce płyty: ciężki, rytualny marsz o wojowniku na progu śmierci i chłodnej kosmologii Północy.
+3. ***Father to Son*** (6:28) — jedna z najbardziej poruszających kompozycji w katalogu Bathory: międzypokoleniowy testament przekazywany w chwilach przełomu.
+4. ***Song to Hall Up High*** (2:30) i ***Home of Once Brave*** (6:43) — akustyczna inwokacja przechodząca w gorzką elegię o ziemi, której dawna duma odchodzi w cień.
+5. ***One Rode to Asa Bay*** (9:09) — finałowa kronika (dedykowana pisarzowi C. Deanowi Anderssonowi), opowiadająca o przybyciu nowej wiary na północne wybrzeże i bolesnym zderzeniu dwóch epok.
+
+Warto przy okazji przypomnieć częste nieporozumienie: sam utwór tytułowy *Hammerheart* (oparty na temacie *Jowisza* z suity *Planety* Gustava Holsta), choć powstał w tym samym kręgu inspiracji, trafił dopiero na kolejny album — *Twilight of the Gods* z 1991 roku.
+
+## Malarski klucz: „The Funeral of a Viking”
+
+Wizualnym bliźniakiem płyty stał się wiktoriański obraz olejny sir **Franka Dicksee’a** ***The Funeral of a Viking*** z 1893 roku (ze zbiorów Manchester Art Gallery). Płonący drakkar odpychany w ciemną falę o zmierzchu, wojownicy brodzący w zimnej pianie i zderzenie gorącego, złoto-pomarańczowego ognia z głębokim pruskim błękitem nieba idealnie streszczają emocjonalną temperaturę muzyki Quorthona: **ogień pamięci płonący na tle zimnego zmierzchu epoki**.
+
+---
+
+Poniżej galeria **ośmiu malarskich wariacji** przygotowanych przez sztuczną inteligencję w XIX-wiecznej, olejnej estetyce oryginału Dicksee’a — ukazujących różne oblicza tego samego morskiego pogrzebu: od otwartego morza, śnieżnego szkwału i burzy z piorunami, po północną zorzę, wysoki klif nad fiordem i popiół o świcie.
+`,
+    galleryTitle: 'Galeria · Wariacje na temat okładki „Hammerheart”',
+    gallery: [
+      {
+        src: 'images/hammerheart-01-z-otwartego-morza.jpg',
+        caption: 'Z otwartego morza — płonący drakkar na wzburzonej fali i szpaler pochodni na zamglonym brzegu fiordu',
+        aiGenerated: true
+      },
+      {
+        src: 'images/hammerheart-02-zimowe-pozegnanie.jpg',
+        caption: 'Zimowe pożegnanie — wojownicy i kobiety na zaśnieżonym wybrzeżu w świetle płonącego stosu',
+        aiGenerated: true
+      },
+      {
+        src: 'images/hammerheart-03-szkwal-i-snieg.jpg',
+        caption: 'Szkwał i lód — nocny pogrzeb wśród kry i górskiej zamieci (klimat „Baptised in Fire and Ice”)',
+        aiGenerated: true
+      },
+      {
+        src: 'images/hammerheart-04-burza-thora.jpg',
+        caption: 'Pod burzowym niebem — błyskawica rozcinająca chmury nad drakkarem walczącym z ulewą i falą',
+        aiGenerated: true
+      },
+      {
+        src: 'images/hammerheart-05-noc-pod-zorza.jpg',
+        caption: 'Noc pod zorzą polarną — spokojna, lustrzana tafla fiordu rozświetlona ogniem i szmaragdową poświatą nieba',
+        aiGenerated: true
+      },
+      {
+        src: 'images/hammerheart-06-popiol-o-swicie.jpg',
+        caption: 'Popiół o świcie — dopalający się szkielet łodzi, porzucona tarcza i mgła nad zatoką (echo „One Rode to Asa Bay”)',
+        aiGenerated: true
+      },
+      {
+        src: 'images/hammerheart-07-klif-o-zmierzchu.jpg',
+        caption: 'Z wysokiego klifu — dwaj strażnicy na skalnej krawędzi patrzący w głąb mrocznego fiordu o zmierzchu',
+        aiGenerated: true
+      },
+      {
+        src: 'images/bathory-stos-nad-fiordem.jpg',
+        caption: 'Stos nad zatoką — klasyczny kadr zmierzchu na styku malarstwa Franka Dicksee’a i północnego romantyzmu',
+        aiGenerated: true
+      }
+    ]
+  },
+  {
     slug: 'de-profundis-vader-trzy-glosy-z-glebokosci',
     title: 'Trzy głosy z głębokości — analiza tekstów „De Profundis” zespołu Vader pod kątem autorów',
     date: '2026-11-29',
@@ -129,8 +223,7 @@ window.BLOG_POSTS = [
       'Dlaczego drugi album studyjny Vader z 1995 roku nie brzmi jak jednorodny manifest death metalowy, lecz jak polifonia trzech autorów: ezoteryka Pawła Wasilewskiego, buntownika Piotra Wiwczarka i postmodernisty Pawła Frelika.',
     soundtrack: {
       artist: 'Vader',
-      title: 'De Profundis (1995)',
-      url: 'https://www.youtube.com/results?search_query=Vader+De+Profundis+1995+full+album'
+      title: 'De Profundis (1995)'
     },
     content: `
 Warstwa tekstowa ***De Profundis*** (1995) — drugiego albumu studyjnego olsztyńskiego **Vader** — pozostaje jednym z najciekawszych zjawisk w polskim death metalu lat dziewięćdziesiątych właśnie dlatego, że **nie wyszła spod jednego pióra**. Dziewięć kompozycji z podstawowego wydania płyty dzieli się między **trzech autorów**, z których każdy wnosi własny słownik, odmienną tradycję intelektualną i inny rodzaj ciemności.
@@ -196,8 +289,7 @@ Właśnie ten nieoczekiwany splot — **postmodernistycznej prozy**, **hermetycz
       'Co łączy archaiczne zimowe maszkary Europy — Turonia, Krampusa, Kukeri, tańce jelenia, Tschäggättä i Mamuthones z cyklu Wilder Mann — z teatralną grozą okładki Bathory z 1987 roku.',
     soundtrack: {
       artist: 'Bathory',
-      title: 'Under the Sign of the Black Mark (1987)',
-      url: 'https://www.youtube.com/results?search_query=Bathory+Under+the+Sign+of+the+Black+Mark'
+      title: 'Under the Sign of the Black Mark (1987)'
     },
     content: `
 Kiedy francuski fotograf **Charles Fréger** przemierzał Europę, dokumentując przedchrześcijańskie obrzędy zimowe w cyklu *Wilder Mann*, odkrył uderzającą ciągłość formy: od polskich pól po Alpy, Bałkany, Karpaty i Sardynię człowiek od tysiącleci nakładał na siebie futro, róg, kość i dzwonki, by na chwilę przestać być jednostką, a stać się **żywym ucieleśnieniem zimy**.
@@ -268,8 +360,7 @@ Poniżej sześć studyjnych portretów zrealizowanych przez sztuczną inteligenc
       'Jak w ciągu dwóch pokoleń na nizinie wielkopolskiej wyrosła sprawna machina państwowa: dendrochronologia, wały hakowe, drużyna książęca i północne sploty.',
     soundtrack: {
       artist: 'Bathory',
-      title: 'Hammerheart (1990)',
-      url: 'https://www.youtube.com/results?search_query=Bathory+Hammerheart'
+      title: 'Hammerheart (1990)'
     },
     content: `
 Kiedy patrzymy na mapę Europy połowy X wieku, tempo, w jakim uformowało się władztwo pierwszych Piastów, wciąż budzi zdumienie historyków i archeologów. W ciągu zaledwie kilkudziesięciu lat dawne, rozproszone osadnictwo plemienne w Wielkopolsce zostało zastąpione spójną siecią potężnych ośrodków centralnych: **Gniezna, Poznania, Ostrowa Lednickiego, Giecza i Grzybowa**.
@@ -543,7 +634,11 @@ window.GLOSSARY = {
   'Sothis':
     'Starogrecka nazwa Syriusza (egip. Sopdet), najjaśniejszej gwiazdy nieba, kluczowej dla egipskiego kalendarza wylewów Nilu i nowożytnej ezoteryki.',
   'Trystero':
-    'Tajny, podziemny system pocztowy z powieści Thomasa Pynchona „49 idzie pod młotek” (1966), symbolizujący równoległą rzeczywistość wydziedziczonych.'
+    'Tajny, podziemny system pocztowy z powieści Thomasa Pynchona „49 idzie pod młotek” (1966), symbolizujący równoległą rzeczywistość wydziedziczonych.',
+  'viking metalem':
+    'Nurt metalu ekstremalnego zapoczątkowany przez Bathory („Blood Fire Death”, „Hammerheart”), łączący surowość black metalu z epickimi melodiami, chórami i tematyką nordycką.',
+  'Franka Dicksee’a':
+    'Sir Frank Dicksee (1853–1928) — angielski malarz wiktoriański i późniejszy prezes Royal Academy, autor słynnego płótna „The Funeral of a Viking” (1893).'
 };
 
 /**
