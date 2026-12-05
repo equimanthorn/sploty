@@ -5,7 +5,16 @@
     <link>./</link>
     <description>Minimalistyczny dziennik o technologii, muzyce death i black metalowej, filozofii, języku, kulturze północy oraz państwie Piastów i wczesnym polskim średniowieczu.</description>
     <language>pl</language>
-    <lastBuildDate>Sat, 05 Dec 2026 22:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 22:25:00 +0100</lastBuildDate>
+
+    <item>
+      <title>Equimanthorn — kiedy ambient budzi strach większy niż hordy black metalu</title>
+      <link>./#/wpis/equimanthorn-czysty-strach-i-rytualny-dark-ambient</link>
+      <guid isPermaLink="false">sploty-equimanthorn-czysty-strach-i-rytualny-dark-ambient</guid>
+      <pubDate>Sat, 05 Dec 2026 22:25:00 +0100</pubDate>
+      <category>Muzyka</category>
+      <description>O rytualnym dark ambiencie projektu Equimanthorn („Nindinugga Nimshimshargal Enlillara”, 1994) i tym, dlaczego cisza, pogłos i sumeryjskie inwokacje budzą strach głębszy niż ściana gitar black metalu. (Esej przygotowany z udziałem AI).</description>
+    </item>
 
     <item>
       <title>Dźwięk śniegu i ściana przesteru — dlaczego ambient jest bliźniakiem black i death metalu</title>

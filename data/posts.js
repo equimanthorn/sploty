@@ -118,6 +118,48 @@ Na gruncie rozporządzenia RODO przysługuje Ci prawo dostępu do swoich danych,
 
 window.BLOG_POSTS = [
   {
+    slug: 'equimanthorn-czysty-strach-i-rytualny-dark-ambient',
+    title: 'Equimanthorn — kiedy ambient budzi strach większy niż hordy black metalu',
+    date: '2026-12-05',
+    category: 'Muzyka',
+    aiGenerated: true,
+    aiNote: 'Esej przygotowany z udziałem sztucznej inteligencji (AI) na podstawie spostrzeżeń autora.',
+    excerpt:
+      'Bez gitarowej ściany, bez blast beatów i bez bezpiecznego dystansu sceny. Dlaczego rytualny dark ambient projektu Equimanthorn potrafi wywołać czysty, pierwotny lęk, którego nie osiąga nawet najbardziej ekstremalny black metal.',
+    soundtrack: {
+      artist: 'Equimanthorn',
+      title: 'Nindinugga Nimshimshargal Enlillara (1994)'
+    },
+    content: `
+Jeśli *The Sound of Snow* Motionfield pokazuje kontemplacyjną, lodowatą twarz ambientu, to na najciemniejszym, najbardziej niepokojącym krańcu tego samego spektrum stoi **Equimanthorn** — muzyka, której nie da się słuchać obojętnie. Nie ma w niej melancholijnego ukojenia ani zimowej zadumy. Zostaje **czysty, fizjologiczny strach** — cięższy i bardziej bezlitosny niż ten, który potrafią wywołać całe legiony black metalowych zespołów.
+
+## Dlaczego lęk bez gitar uderza mocniej?
+
+Na pierwszy rzut ucha wydaje się to nieintuicyjne: jak coś pozbawionego przesterowanych gitar, wściekłego skrzeku i karabinowej perkusji może być mroczniejsze od ekstremalnego metalu? Odpowiedź leży w psychologii odbioru:
+
+- **Black metal daje słuchaczowi tarczę formy.** Nawet najbardziej ekstremalny riff ma puls, strukturę, energię buntu i rozpoznawalny kod gatunkowy. Ciało łapie rytm, a umysł natychmiast wie: *to jest muzyka, to jest zespół, to jest spektakl*.
+- **Equimanthorn tę tarczę rozbija.** Gdy znikają gitary i znane metrum, znika też bezpieczna granica między słuchaczem a dźwiękiem. Zostaje duszna, klaustrofobiczna komora echa, niskie drony pełzające pod powierzchnią słyszalności, surowe uderzenia bębnów obrzędowych i głosy brzmiące nie jak wokal, lecz jak **podsłuchany w ciemności rytuał**.
+
+> Słuchając black metalu, stoimy naprzeciw sceny. Słuchając Equimanthorn w ciemnym pokoju, mamy niepokojące wrażenie, że przypadkiem uchyliliśmy drzwi do miejsca, w którym nie powinniśmy się znaleźć.
+
+## Z kręgu Bathory i Absu ku sumeryjskiemu podziemiu
+
+Sam rodowód projektu tłumaczy, dlaczego ta ciemność jest tak gęsta i pozbawiona udawania. **Equimanthorn** narodził się na początku lat dziewięćdziesiątych w Teksasie jako pozametalowe, rytualne laboratorium kluczowych muzyków legendarnego **Absu** — **Proscriptora** i **Equitanta** (z udziałem współpracowników z podziemia okultystycznego). Nazwa została zaczerpnięta wprost z utworu **Bathory** z albumu *Under the Sign of the Black Mark* (1987) — jakby twórcy postanowili wyjąć samą grozę tamtej okładki i rozciągnąć ją w czasie bez jednej gitarowej nuty.
+
+Najbardziej wstrząsającym świadectwem tej estetyki pozostaje debiutancki album ***Nindinugga Nimshimshargal Enlillara*** (1994, wydany przez greckie Unisound Records). Już same tytuły kompozycji wyznaczają mapę tej podróży:
+
+- ***Reflections of the First Rays of the Moon (Possess Me)*** — powolne wejście w nocny trans, gdzie cisza waży tyle samo co dźwięk.
+- ***The Cold Mystic Winds of Nanakanisurra (Dwelling South in the Crimson Desert: Roba El Khaliyeh)*** — dźwiękowa wizja pustynnego bezkresu **Rub’ al-Chali** („Pustej Ćwiartki”), w którym wiatr, pogłos i obrzędowe recytacje zamieniają przestrzeń w bezczasowy labirynt.
+- ***Thy Queen Ereshkigal (Truth of the Sword Shall Be Known to All)*** — odwołanie do **Ereszkigal**, mezopotamskiej królowej świata podziemnego, obecnej tu nie jako literacka ciekawostka, lecz jako zimna, nieubłagana obecność.
+
+## Dwa bieguny jednej nocy
+
+Zestawienie dwóch skrajnych doświadczeń ambientowych — lodowatej, otwartej bieli *Motionfield* oraz dusznego, rytualnego mroku *Equimanthorn* — pokazuje, jak blisko ten pozornie „cichy” gatunek stoi najgłębszych warstw metalu ekstremalnego.
+
+W black i death metalu groza często wybucha na zewnątrz — jak burza, ogień i wojna. W **Equimanthorn** ciemność nie atakuje hałasem. Ona po prostu **wchodzi do pomieszczenia i zamyka za sobą drzwi**.
+`
+  },
+  {
     slug: 'ambient-i-ekstremalny-metal-motionfield-the-sound-of-snow',
     title: 'Dźwięk śniegu i ściana przesteru — dlaczego ambient jest bliźniakiem black i death metalu',
     date: '2026-12-05',
@@ -701,13 +743,24 @@ window.GLOSSARY = {
   'drony':
     'W muzyce ambient i eksperymentalnej długie, jednostajnie wybrzmiewające dźwięki lub klastery harmoniczne budujące efekt zatrzymania czasu i medytacyjnej gęstości.',
   'Cold Meat Industry':
-    'Legendarna szwedzka wytwórnia założona przez Rogera Karmanika (1987), kluczowy ośrodek dark ambientu i muzyki industrialnej, silnie powiązany ze skandynawskim podziemiem lat 90.'
+    'Legendarna szwedzka wytwórnia założona przez Rogera Karmanika (1987), kluczowy ośrodek dark ambientu i muzyki industrialnej, silnie powiązany ze skandynawskim podziemiem lat 90.',
+  'Ereszkigal':
+    'W mitologii sumeryjskiej i babilońskiej władczyni świata podziemnego (Irkalli), siostra Inanny/Isztar — strażniczka nieodwracalnego porządku krainy zmarłych.',
+  'Rub’ al-Chali':
+    '„Pusta Ćwiartka” — jedna z największych pustyń piaszczystych świata na Półwyspie Arabskim; w literaturze grozy (m.in. u H.P. Lovecrafta) kojarzona z zaginionym Miastem Filarów i zakazaną wiedzą.'
 };
 
 /**
  * Biblioteka i Płytoteka (#/biblioteka) — polecane książki, płyty i źródła historyczne.
  */
 window.LIBRARY_ITEMS = [
+  {
+    kind: 'Płyty',
+    author: 'Equimanthorn',
+    title: 'Nindinugga Nimshimshargal Enlillara',
+    year: '1994',
+    note: 'Kultowy rytualny dark ambient z kręgu Absu (Proscriptor, Equitant) — sumeryjskie inwokacje, duszny pogłos i pierwotny lęk bez jednej gitarowej nuty.'
+  },
   {
     kind: 'Płyty',
     author: 'Motionfield',
