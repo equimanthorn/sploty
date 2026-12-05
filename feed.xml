@@ -5,7 +5,16 @@
     <link>./</link>
     <description>Minimalistyczny dziennik o technologii, muzyce death i black metalowej, filozofii, języku, kulturze północy oraz państwie Piastów i wczesnym polskim średniowieczu.</description>
     <language>pl</language>
-    <lastBuildDate>Fri, 04 Dec 2026 11:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 22:00:00 +0100</lastBuildDate>
+
+    <item>
+      <title>Dźwięk śniegu i ściana przesteru — dlaczego ambient jest bliźniakiem black i death metalu</title>
+      <link>./#/wpis/ambient-i-ekstremalny-metal-motionfield-the-sound-of-snow</link>
+      <guid isPermaLink="false">sploty-ambient-i-ekstremalny-metal-motionfield-the-sound-of-snow</guid>
+      <pubDate>Sat, 05 Dec 2026 22:00:00 +0100</pubDate>
+      <category>Muzyka</category>
+      <description>O fascynacji muzyką ambient i jej nieoczywistych związkach z black i death metalem na przykładzie albumu „The Sound of Snow” (2010) szwedzkiego projektu Motionfield. (Esej przygotowany z udziałem AI).</description>
+    </item>
 
     <item>
       <title>Hammerheart — jak Quorthon zamienił black metal w północny epos</title>
