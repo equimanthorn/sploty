@@ -597,6 +597,14 @@ Prostota w technologii nie oznacza prymitywizmu — oznacza brak zbędnych punkt
  */
 window.MISCELLANEA = [
   {
+    date: '2026-12-05',
+    kind: 'Etymologia',
+    aiGenerated: true,
+    title: 'Śnieg, snjór, sniegas i sneha — jeden praindoeuropejski szum',
+    text: 'Polski **śnieg**, litewski *sniegas*, rosyjski *снег*, niemiecki *Schnee*, angielski *snow*, staronordycki *snjór* / *snær* i irlandzkie *sneachta* wyrastają z jednego praindoeuropejskiego rdzenia `*snóygʷʰos`. Nawet romańskie *neve / nieve / neige* (od łac. *nix, nivis*) i greckie *nípha* to ten sam wyraz, który utracił początkowe *s-*. Najbardziej zaskakujące przesunięcie zaszło jednak w sanskrycie: pokrewne **sneha** przeszło od „wilgoci i lepkości” śniegu do oleju, a stamtąd do… **czułości i przywiązania**. Tymczasem tuż obok, w rodzinie ugrofińskiej, słychać już zupełnie inny świat: fińskie i estońskie *lumi* oraz węgierskie *hó*.',
+    source: 'Etymologia indoeuropejska · na marginesie „The Sound of Snow”'
+  },
+  {
     date: '2026-11-22',
     kind: 'Historia',
     aiGenerated: true,
