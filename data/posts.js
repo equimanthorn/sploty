@@ -118,6 +118,56 @@ Na gruncie rozporządzenia RODO przysługuje Ci prawo dostępu do swoich danych,
 
 window.BLOG_POSTS = [
   {
+    slug: 'darkthrone-od-soulside-journey-do-a-blaze-in-the-northern-sky',
+    title: 'Porzucić doskonałość — dlaczego Darkthrone po „Soulside Journey” wybrało black metal',
+    date: '2026-12-18',
+    category: 'Muzyka',
+    aiGenerated: true,
+    aiNote: 'Esej przygotowany z udziałem sztucznej inteligencji (AI) na podstawie pytania i tematu wskazanego przez autora.',
+    excerpt:
+      'Mieli w rękach jeden z najlepszych technicznych albumów death metalowych początku lat 90. i otwartą drogę do sukcesu. Zamiast iść dalej, zamknęli gotowego następcę w szufladzie i rzucili się w lodowaty prymitywizm.',
+    soundtrack: {
+      artist: 'Darkthrone',
+      title: 'Soulside Journey (1991) / A Blaze in the Northern Sky (1992)'
+    },
+    content: `
+W historii muzyki ekstremalnej mało jest decyzji równie radykalnych jak zwrot norweskiego **Darkthrone** na przełomie 1991 i 1992 roku. Kiedy ukazało się ***Soulside Journey*** (1991), nagrane jesienią poprzedniego roku w sztokholmskim **Sunlight Studio** pod okiem Tomasa Skogsberga, zespół miał wszystko: techniczny kunszt, mroczną kosmiczną atmosferę, uznanie sceny i wsparcie brytyjskiej wytwórni Peaceville Records.
+
+A jednak w ciągu kilkunastu miesięcy **Fenriz** i **Nocturno Culto** świadomie spalili ten most, odrzucili warsztatową sprawność i wydali ***A Blaze in the Northern Sky*** (1992) — album, który stał się kamieniem węgielnym norweskiej drugiej fali black metalu. Dlaczego porzucili gatunek, w którym byli wybitni?
+
+## Przesyt gładkim death metalem
+
+Rok 1991 był momentem, w którym death metal przestał być małym, groźnym podziemiem. Scena florydzka i szwedzka gwałtownie urosły, brzmienie stawało się coraz bardziej selektywne i sterylne, a kompozycje coraz częściej przypominały wyścig na precyzję oraz szybkość.
+
+Dla Fenriza i Nocturno Culto ta profesjonalizacja okazała się zabójcza dla klimatu. W wywiadach wspominali później, że w „czystym”, coraz bardziej sportowym death metalu przestało im wystarczać prawdziwej ciemności — zniknęła dzikość, niepokój i poczucie obcowania z czymś niebezpiecznym.
+
+## Zaginione ogniwo: „Goatlord” schowany w szufladzie
+
+Przemiana nie wydarzyła się z dnia na dzień. Zanim w ogóle pojawił się pomysł na *A Blaze in the Northern Sky*, Darkthrone napisało i zarejestrowało na próbach instrumentalny materiał na drugi album — ***Goatlord***. Była to fascynująca, połamana hybryda technicznego death/doomu z narastającym chłodem i mrokiem.
+
+W trakcie pracy muzycy doszli jednak do bezkompromisowego wniosku: to wciąż brzmi zbyt „deathmetalowo” i zbyt skomplikowanie. Zamiast poprawiać stare struktury, **odłożyli całą płytę na półkę** (ukazała się dopiero w 1996 roku z dogranymi później wokalami) i postanowili zacząć od zera.
+
+## Euronymous, powrót do korzeni i bunt przeciw formie
+
+W latach 1990–1991 potężnym katalizatorem stał się **Øystein „Euronymous” Aarseth** z Mayhem — założyciel wytwórni **Deathlike Silence Productions** i sklepu Helvete w Oslo. Rodzące się norweskie podziemie definiowało się wprost w opozycji do modnego death metalu: zamiast studyjnej perfekcji stawiało na surowy prymitywizm, chłód, szum taśmy i powrót do ducha pierwszej fali lat osiemdziesiątych.
+
+- **Bathory, Celtic Frost, Hellhammer i Venom** — to na tych zespołach Fenriz i jego koledzy wychowali się, zanim jeszcze zainteresowali się szwedzkim death metalem.
+- Przejście na black metal nie było więc modną przebieranką, lecz **powrotem do źródła** — zredukowaniem muzyki do hipnotycznego riffu, surowej przestrzeni i atmosfery północnej nocy.
+
+> Czasem jedynym sposobem, żeby odzyskać prawdę w sztuce, jest świadome odrzucenie biegłości, którą dopiero co się zdobyło.
+
+## Ultimatum dla Peaceville i narodziny hybrydy
+
+Zwrot był tak gwałtowny, że basista **Dag Nilsen** nie zamierzał brać w nim udziału i rozstał się z grupą (nagrywając partie basu na nową płytę już tylko jako muzyk sesyjny). Kiedy zaś zespół wysłał taśmę matkę *A Blaze in the Northern Sky* do Peaceville Records, wytwórnia przeżyła szok — oczekiwała drugiego, przebojowego *Soulside Journey*. Darkthrone postawiło sprawę na ostrzu noża: albo album ukaże się bez żadnych poprawek, albo przejdą do Deathlike Silence Productions. Wytwórnia ustąpiła.
+
+Co szczególnie ciekawe, sam Fenriz przyznawał po latach, że ze względu na napięty termin sesji w Creative Studios (sierpień 1991) płyta pozostała jeszcze **genialną formą przejściową**: tylko trzy kompozycje (*Kathaarian Life Code*, *In the Shadow of the Horns* i *Where Cold Winds Blow*) napisali już od początku jako czysty, prymitywny black metal, podczas gdy reszta wciąż nosiła pod lodowatą powierzchnią ślady dawnych struktur deathmetalowych. Pełna asceza miała nadejść dopiero na *Under a Funeral Moon* (1993) i *Transilvanian Hunger* (1994).
+
+---
+
+Właśnie dlatego historia przejścia od *Soulside Journey* do *A Blaze in the Northern Sky* tak mocno rezonuje ze **Splotami**: pokazuje moment, w którym twórcy porzucają efektowną złożoność nie z braku umiejętności, lecz z potrzeby **surowej, nagiej formy**, w której nic nie odwraca uwagi od atmosfery.
+`
+  },
+  {
     slug: 'equimanthorn-czysty-strach-i-rytualny-dark-ambient',
     title: 'Equimanthorn — kiedy ambient budzi strach większy niż hordy black metalu',
     date: '2026-12-05',
@@ -747,13 +797,26 @@ window.GLOSSARY = {
   'Ereszkigal':
     'W mitologii sumeryjskiej i babilońskiej władczyni świata podziemnego (Irkalli), siostra Inanny/Isztar — strażniczka nieodwracalnego porządku krainy zmarłych.',
   'Rub’ al-Chali':
-    '„Pusta Ćwiartka” — jedna z największych pustyń piaszczystych świata na Półwyspie Arabskim; w literaturze grozy (m.in. u H.P. Lovecrafta) kojarzona z zaginionym Miastem Filarów i zakazaną wiedzą.'
+    '„Pusta Ćwiartka” — jedna z największych pustyń piaszczystych świata na Półwyspie Arabskim; w literaturze grozy (m.in. u H.P. Lovecrafta) kojarzona z zaginionym Miastem Filarów i zakazaną wiedzą.',
+  'Sunlight Studio':
+    'Słynne sztokholmskie studio nagraniowe prowadzone przez Tomasa Skogsberga, w którym na początku lat 90. powstało charakterystyczne brzmienie szwedzkiego death metalu (Entombed, Dismember, debiut Darkthrone).',
+  'Deathlike Silence Productions':
+    'Niezależna norweska wytwórnia płytowa założona przez Euronymousa (Mayhem) w Oslo — kluczowa oficyna dla wczesnej fali norweskiego black metalu (m.in. Burzum, Merciless, Abruptum).',
+  'Goatlord':
+    'Instrumentalny materiał nagrany przez Darkthrone na przełomie 1990 i 1991 roku jako niedoszły następca „Soulside Journey”, odłożony na półkę w chwili zwrotu ku black metalowi i wydany dopiero w 1996 roku.'
 };
 
 /**
  * Biblioteka i Płytoteka (#/biblioteka) — polecane książki, płyty i źródła historyczne.
  */
 window.LIBRARY_ITEMS = [
+  {
+    kind: 'Płyty',
+    author: 'Darkthrone',
+    title: 'Soulside Journey / A Blaze in the Northern Sky',
+    year: '1991 / 1992',
+    note: 'Dwie sąsiednie płyty dzielące zaledwie rok, a zarazem cały kosmos estetyczny: od kunsztownego death metalu ze Sunlight Studio po lodowaty manifest norweskiego black metalu.'
+  },
   {
     kind: 'Płyty',
     author: 'Equimanthorn',
