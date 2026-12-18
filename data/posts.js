@@ -118,6 +118,78 @@ Na gruncie rozporządzenia RODO przysługuje Ci prawo dostępu do swoich danych,
 
 window.BLOG_POSTS = [
   {
+    slug: 'nocturnus-death-metal-ktory-otworzyl-mnie-na-ambient',
+    title: 'Nocturnus — death metal, który otworzył mnie na ambient',
+    date: '2026-12-18',
+    category: 'Muzyka',
+    aiGenerated: true,
+    galleryAiGenerated: true,
+    aiNote:
+      'Esej oraz towarzysząca mu galeria czterech grafik zostały przygotowane z udziałem sztucznej inteligencji (AI) na podstawie tematu wskazanego przez autora.',
+    excerpt:
+      'Zanim sięgnąłem po czysty ambient, pierwsze drzwi do zimnej, kosmicznej przestrzeni uchylił mi w 1990 roku florydzki Nocturnus — zespół, który w samym sercu brutalnego death metalu postawił pełnoetatowy syntezator.',
+    soundtrack: {
+      artist: 'Nocturnus',
+      title: 'The Key (1990) / Thresholds (1992)'
+    },
+    content: `
+Kiedy cofam się pamięcią do momentu, w którym świat brutalnego death metalu po raz pierwszy uchylił mi drzwi ku muzyce **ambient**, nie trafiam wcale na klasykę elektroniki lat siedemdziesiątych. Trafiam na październik 1990 roku, okładkę **Dana Seagrave’a** i debiutancki album florydzkiego **Nocturnus** — ***The Key***.
+
+W tamtym czasie death metal z Tampy kojarzył się przede wszystkim z przyziemnym, mięsistym ciężarem. A jednak **Nocturnus** zrobił rzecz, która na zawsze zmieniła sposób, w jaki słyszę przestrzeń w ciężkiej muzyce: wpuścił między połamane, techniczne riffy zimny, kosmiczny oddech syntezatora.
+
+## Klawisze w samym sercu Morrisound
+
+Założony przez **Mike’a Browninga** (perkusistę, wokalistę i współzałożyciela wczesnego Morbid Angel) zespół nagrał *The Key* w legendarnym **Morrisound Studio** dla oficyny Earache Records. W tamtych realiach decyzja o uczynieniu z klawiszowca **Louisa Panzera** pełnoprawnego, stałego członka deathmetalowego składu była niemal herezją.
+
+Klawisze na *The Key* — a dwa lata później również na *Thresholds* (1992) — nie pełniły roli grzecznego intra przed pierwszym uderzeniem perkusji:
+
+- **Budowały trzeci wymiar aranżacji** — unosiły się nad technicznymi solówkami i połamaną rytmiką jak zimna mgła nad ruiną.
+- **Zmieniały temperaturę gatunku** — zamiast klaustrofobicznej, dusznej piwnicy otwierały przed słuchaczem bezkresną, metaliczną pustkę kosmosu i obcych ruin.
+- **Zatrzymywały czas** — w przejściach i interludiach (*Lake of Fire*, *Visions from Beyond the Grave*, *Andromeda Strain*, *Empire of the Sands*) rytm na chwilę cichł, a zostawały same niepokojące, długie plamy syntezatorowe, brzmiące jak fragmenty zapomnianego filmu science fiction.
+
+> Zanim poznałem słowo „ambient”, słyszałem już jego obietnicę w chwilach, gdy gitary Nocturnus milkły, a w słuchawkach zostawał sam chłodny pogłos syntezatora Louisa Panzera.
+
+## Kosmos, okultyzm i most ku ciszy
+
+Sama koncepcja *The Key* — skrzyżowanie mrocznego science fiction z okultyzmem, opowieść o cyborgu cofającym się w czasie do roku zerowego — była na tle ówczesnej sceny czymś zupełnie osobnym. Ale jeszcze ważniejszy od fabuły okazał się **język dźwiękowy**, jaki ta wizja wymusiła.
+
+Dla ucha wychowanego na przesterowanych gitarach Nocturnus działało jak idealny **most percepcyjny**. Oswajało słuchacza z długim wybrzmiewaniem pojedynczego akordu, z napięciem budowanym nie prędkością, lecz barwą i pogłosem, z chłodnym poczuciem ogromnej, nieludzkiej skali. Nic dziwnego, że po latach ten sam trop podjęły zespoły pokroju Blood Incantation (dochodząc na *Timewave Zero* aż do czystego, bezgitarowego kosmicznego ambientu) czy całe skrzydło atmosferycznego death i black metalu.
+
+## Od „The Key” do „The Sound of Snow” i „Equimanthorn”
+
+Patrząc z dzisiejszej perspektywy, moja droga do ambientu wydaje się zupełnie naturalna. Zaczęła się właśnie tam — w chwili, gdy w środku brutalnej płyty z 1990 roku odkryłem, że **największe wrażenie robią na mnie sekundy czystej, chłodnej przestrzeni**.
+
+Z tego samego źródła biorą się późniejsze powroty zarówno do lodowatej ciszy *Motionfield*, jak i do dusznego, rytualnego mroku *Equimanthorn*. Nocturnus pokazało mi pierwszy raz, że prawdziwy ciężar w muzyce nie zależy wyłącznie od przesteru — czasem mieści się w jednym, powoli gasnącym dźwięku zawieszonym w ciemności.
+
+---
+
+Poniżej cztery surowe, kinowe kadry sci-fi wygenerowane przez sztuczną inteligencję — utrzymane w oszczędnej estetyce paleoastronautyki i starożytnych pozaziemskich megastruktur (bliżej *Prometeusza* i *Nowego początku* niż kiczowatego fantasy), domknięte ujęciem analogowego syntezatora z 1990 roku.
+`,
+    galleryTitle: 'Galeria · Starożytni kosmici i echo „The Key”',
+    gallery: [
+      {
+        src: 'images/nocturnus-klucz-otchlani.jpg',
+        caption: 'Półksiężycowy monolit — przedludzka, zwietrzała struktura obcego pochodzenia wrośnięta w bazaltowe klify w mroźnej mgle („Neolithic” / „The Key”)',
+        aiGenerated: true
+      },
+      {
+        src: 'images/nocturnus-jezioro-ognia.jpg',
+        caption: 'Kaldera megastruktury — potężne, pozaziemskie łuki ze stopu i kamienia wyłaniające się nad geotermalną szczeliną („Lake of Fire”)',
+        aiGenerated: true
+      },
+      {
+        src: 'images/nocturnus-imperium-piaskow.jpg',
+        caption: 'Wykopalisko w piasku — odsłonięte przez wiatr żebra pradawnego obcego statku wtopione w warstwy pustynnych skał („Empire of the Sands”)',
+        aiGenerated: true
+      },
+      {
+        src: 'images/nocturnus-echo-andromedy.jpg',
+        caption: 'Analogowy pogłos — czarny, porysowany panel syntezatora i nikły ślad fali na oscyloskopie w ciemnym studiu (most od death metalu ku ambientowi)',
+        aiGenerated: true
+      }
+    ]
+  },
+  {
     slug: 'darkthrone-od-soulside-journey-do-a-blaze-in-the-northern-sky',
     title: 'Porzucić doskonałość — dlaczego Darkthrone po „Soulside Journey” wybrało black metal',
     date: '2026-12-18',
@@ -803,13 +875,24 @@ window.GLOSSARY = {
   'Deathlike Silence Productions':
     'Niezależna norweska wytwórnia płytowa założona przez Euronymousa (Mayhem) w Oslo — kluczowa oficyna dla wczesnej fali norweskiego black metalu (m.in. Burzum, Merciless, Abruptum).',
   'Goatlord':
-    'Instrumentalny materiał nagrany przez Darkthrone na przełomie 1990 i 1991 roku jako niedoszły następca „Soulside Journey”, odłożony na półkę w chwili zwrotu ku black metalowi i wydany dopiero w 1996 roku.'
+    'Instrumentalny materiał nagrany przez Darkthrone na przełomie 1990 i 1991 roku jako niedoszły następca „Soulside Journey”, odłożony na półkę w chwili zwrotu ku black metalowi i wydany dopiero w 1996 roku.',
+  'Morrisound Studio':
+    'Legendarne studio nagraniowe braci Toma i Jima Morrisów w Tampie na Florydzie — matecznik amerykańskiego death metalu przełomu lat 80. i 90. (Death, Morbid Angel, Obituary, Nocturnus).',
+  'Dana Seagrave’a':
+    'Dan Seagrave — brytyjski malarz i ilustrator, autor ikonicznych, drobiazgowych okładek klasycznego death metalu lat 90. (m.in. Nocturnus „The Key”, Entombed, Pestilence, Suffocation, Dismember).'
 };
 
 /**
  * Biblioteka i Płytoteka (#/biblioteka) — polecane książki, płyty i źródła historyczne.
  */
 window.LIBRARY_ITEMS = [
+  {
+    kind: 'Płyty',
+    author: 'Nocturnus',
+    title: 'The Key',
+    year: '1990',
+    note: 'Pionierski techniczny death metal z Florydy z pełnoetatowymi klawiszami Louisa Panzera — album, który otworzył brutalny metal na kosmiczną przestrzeń i ambient.'
+  },
   {
     kind: 'Płyty',
     author: 'Darkthrone',
