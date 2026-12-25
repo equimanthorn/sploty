@@ -118,6 +118,57 @@ Na gruncie rozporządzenia RODO przysługuje Ci prawo dostępu do swoich danych,
 
 window.BLOG_POSTS = [
   {
+    slug: 'bagno-bog-i-ofiary-w-torfie-etymologia-i-archeologia',
+    title: 'Bagno, Bóg i torfowisko — gdzie kończy się etymologia, a zaczyna ołtarz Północy',
+    date: '2026-12-25',
+    category: 'Język',
+    aiGenerated: true,
+    aiNote:
+      'Esej etymologiczno-archeologiczny przygotowany z udziałem sztucznej inteligencji (AI) na podstawie pytania autora.',
+    excerpt:
+      'Polskie bagno, Bóg i angielskie bog brzmią niemal identycznie — i wszystkie trzy sięgają praindoeuropejszczyzny, ale z trzech różnych rdzeni. Tam jednak, gdzie językoznawstwo stawia granicę, łączy je archeologia ofiar bagiennych.',
+    soundtrack: {
+      artist: 'Wardruna',
+      title: 'Runaljod — Gap var Ginnunga (2009)'
+    },
+    content: `
+W języku polskim mało jest par wyrazów tak kuszących dla wyobraźni jak **bagno** i **Bóg** — zwłaszcza gdy dopiszemy do nich jeszcze angielskie *bog* („torfowisko, bagno”). Aż chciałoby się wyprowadzić z tego prosty, poetycki wniosek: że w mowie naszych przodków bagno było po prostu „miejscem Boga”.
+
+Kiedy jednak przyjrzymy się temu zagadnieniu z dyscypliną językoznawstwa porównawczego i archeologii, historia okazuje się jeszcze ciekawsza — bo rozgrywa się na dwóch zupełnie różnych piętrach: **w gramatyce** i **w religii**.
+
+## Praindoeuropejskie korzenie słowa „bagno”
+
+Polskie *bagno* (czeskie *bahno*, ukraińskie i rosyjskie *bagno*, litewskie dialektalne *bognà*) wywodzi się z prasłowiańskiego \`*bagno\`. Współcześni etymolodzy wskazują dwie główne drogi wiodące w głąb praindoeuropejszczyzny i najstarszej warstwy języków Europy:
+
+- **Motywacja barwą torfowiska (Wiesław Boryś, Aleksander Brückner, Franciszek Sławski)** — wiąże \`*bagno\` z prasłowiańskim \`*bagrъ\` („czerwień, purpura, barwa rdzawa”; por. ukraińskie *bahryna* — „rdzawe trzęsawisko”). Oba wyrazy odnosi się do praindoeuropejskiego rdzenia \`*bʰeh₃g-\` („palić, prażyć, piec”, obecnego też w niemieckim *backen* i angielskim *bake*). Nazwa mokradła brałaby się zatem z **brunatno-rdzawej, „przypalonej” barwy wód torfowych i żelazistego szlamu**.
+- **Północnoeuropejska warstwa błotna (Rick Derksen)** — zestawia słowiańskie \`*bagno\` (z hipotetycznej podstawy \`*bʰōgʰ-\` / \`*bʰogʰ-\`) z germańskimi określeniami mułu i szlamu, jak niderlandzkie i dolnoniemieckie *bagger* (skąd wzięła się polska *bagrownica*), dopuszczając udział bardzo starego, przedindoeuropejskiego substratu nizinnej Europy.
+
+Współczesna nauka odrzuca natomiast dawniejsze próby łączenia *bagna* z praindoeuropejskim rdzeniem \`*bʰeg-\` (który dał niemieckie *Bach* — „strumień”), ponieważ bagno z definicji oznacza wodę stojącą i grząską, nie płynący ciek.
+
+## Trzy słowa, trzy różne prardzenie
+
+Największe zaskoczenie pojawia się wtedy, gdy zestawimy obok siebie polskie **bagno**, polskie **Bóg** i angielskie **bog**. Wszystkie trzy mają głębokie, praindoeuropejskie korzenie — ale są **fałszywymi przyjaciółmi**, wyrosłymi z trzech osobnych pni:
+
+1. **Polskie „Bóg” (\`*bogъ\`)** pochodzi od praindoeuropejskiego rdzenia \`*bʰag-\` — „przydzielać, dzielić udział, darzyć losem”. Ten sam rdzeń przetrwał w sanskryckim *bhága* („dawca, pomyślność, pan”), staroperskim *baga* („bóg”) oraz w naszych słowach **bogaty** („ten, kto otrzymał udział”), **ubogi** („pozbawiony udziału”) i **zboże** (pierwotnie wszelki dobytek i szczęście).
+2. **Angielskie „bog” („bagno, torfowisko”)** wywodzi się z praindoeuropejskiego \`*bʰewgʰ-\` („zginać, uginać się”, stąd angielskie *bow*) → praceltyckiego \`*buggos\` („miękki, uginający się pod stopą”) → irlandzkiego *bogach* („grząskie trzęsawisko”).
+3. **Polskie „bagno” (\`*bagno\`)** wyrasta z odrębnego pnia barwy torfowej lub błotnego substratu (\`*bʰeh₃g-\` / \`*bʰogʰ-\`).
+
+> Na poziomie samej etymologii „bagno” nie pochodzi od „Boga”. Ich uderzające podobieństwo brzmieniowe jest zbiegiem okoliczności — ale właśnie w tym miejscu kończy się gramatyka, a zaczyna archeologia.
+
+## Tam, gdzie bagno naprawdę było ołtarzem: ofiary w torfie
+
+To, czego nie spaja fonetyka, **nierozerwalnie łączy historia wierzeń dawnych Indoeuropejczyków**. Dla ludów Europy Północnej i Środkowej — Germanów, Celtów, Bałtów i Słowian — torfowisko nie było „brudnym nieużytkiem”, lecz **strefą liminalną (*sacrum*)**: przestrzenią, która nie jest ani stałym lądem, ani otwartym morzem, a więc działa jak naturalna brama między światem żywych a zaświatami.
+
+- **„Ludzie z bagien” (bog bodies) i ofiary wotywne** — od epoki brązu po epokę żelaza (m.in. **Człowiek z Tollund**, Człowiek z Grauballe, kocioł z Gundestrup czy ogromne depozyty broni z duńskiego **Illerup Ådal**) składano w bagnach broń, kosztowności, zwierzęta i ludzi. Złożenie daru w torfie miało nieodwracalny sens: przedmiot pochłonięty przez bagno nie mógł już wrócić do rąk ludzkich — przechodził na wyłączną własność bóstw (*Bogów-Dawców* losu i urodzaju).
+- **Wczesnosłowiański i piastowski ślad** — podobne depozyty wodno-bagienne znamy również z ziem polskich: od darów składanych na mokradłach po imponujące zbiory wczesnopiastowskiej broni wydobyte z mułów i dna jeziora przy mostach Ostrowa Lednickiego.
+- **Późniejsza degradacja** — dopiero po chrystianizacji dawne, święte moczary i ich duchy opiekuńcze zostały zepchnięte do roli miejsc nieczystych: siedlisk biesów, czartów, błotników i utopców, co na stulecia nadało słowu *bagno* jego dzisiejszy, pejoratywny wydźwięk.
+
+---
+
+Czasem warto oprzeć się pokusie łatwej etymologii ludowej, bo prawda historyczna bywa głębsza niż gra słów. *Bagno* i *Bóg* nie są krewnymi w słowniku — ale przez tysiąclecia spotykały się twarzą w twarz na skraju północnych torfowisk.
+`
+  },
+  {
     slug: 'nocturnus-death-metal-ktory-otworzyl-mnie-na-ambient',
     title: 'Nocturnus — death metal, który otworzył mnie na ambient',
     date: '2026-12-18',
@@ -879,7 +930,13 @@ window.GLOSSARY = {
   'Morrisound Studio':
     'Legendarne studio nagraniowe braci Toma i Jima Morrisów w Tampie na Florydzie — matecznik amerykańskiego death metalu przełomu lat 80. i 90. (Death, Morbid Angel, Obituary, Nocturnus).',
   'Dana Seagrave’a':
-    'Dan Seagrave — brytyjski malarz i ilustrator, autor ikonicznych, drobiazgowych okładek klasycznego death metalu lat 90. (m.in. Nocturnus „The Key”, Entombed, Pestilence, Suffocation, Dismember).'
+    'Dan Seagrave — brytyjski malarz i ilustrator, autor ikonicznych, drobiazgowych okładek klasycznego death metalu lat 90. (m.in. Nocturnus „The Key”, Entombed, Pestilence, Suffocation, Dismember).',
+  'bog bodies':
+    '„Ludzie z bagien” — ludzkie zwłoki zachowane przez tysiąclecia w kwaśnym, beztlenowym środowisku północnoeuropejskich torfowisk (m.in. Dania, Niemcy, Irlandia), często noszące ślady rytualnej ofiary.',
+  'Człowiek z Tollund':
+    'Najsłynniejsze ciało bagienne z epoki żelaza (IV w. p.n.e.), odkryte w 1950 r. w Jutlandii w Danii — zachowane w torfie z niezwykłą precyzją wraz ze skórzanym sznurem na szyi.',
+  'Illerup Ådal':
+    'Stanowisko archeologiczne w Jutlandii (Dania), gdzie w dawnym jeziorze i torfowisku złożono w III–V w. n.e. tysiące sztuk zdobytej broni i ekwipunku pokonanych najeźdźców jako ofiarę wotywną.'
 };
 
 /**
